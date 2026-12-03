@@ -105,6 +105,10 @@ EVM_PRIVATE_KEY=0x... node quickstart.mjs
 
 [`examples/quickstart.mjs`](examples/quickstart.mjs) is about twenty lines: it pays a $0.001 `/ping`, and then runs a transaction preflight check. Failed requests are never charged, and the same wallet pays on Arc and Polygon too.
 
+### Check the seller before you pay
+
+Before an agent pays an x402 seller, `POST /x402/seller-check` ($0.0037) reads the seller's payment request without paying it and returns `ok`, `caution` or `avoid` with a 0-100 risk score: who gets paid, in which asset and network, the price, and whether the payee is on a sanctions or scam list. It checks payment terms only, not whether the seller delivers. [check-the-seller.mjs](examples/check-the-seller.mjs) pays only on `ok`. The check itself was tested live; the script has not been run with its own key yet.
+
 ### Verify before you act
 
 One script, three checks an agent runs before it trusts something: a site (`/safe`), untrusted text (`/injection-check`) and a token on Base (`/chain/token-report`). About $0.023 in total. [verify-before-you-act.mjs](examples/verify-before-you-act.mjs)
