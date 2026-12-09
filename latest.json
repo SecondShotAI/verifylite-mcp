@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-08T19:45:50.025Z",
+  "checkedAt": "2026-12-09T04:42:56.081Z",
   "base": "https://verifylite.hydratinghealingtouch.workers.dev",
   "ok": true,
   "passed": 14,
@@ -9,42 +9,42 @@
       "name": "/health",
       "want": 200,
       "status": 200,
-      "ms": 524,
+      "ms": 388,
       "ok": true
     },
     {
       "name": "/safe",
       "want": 402,
       "status": 402,
-      "ms": 306,
+      "ms": 300,
       "ok": true
     },
     {
       "name": "/read",
       "want": 402,
       "status": 402,
-      "ms": 132,
+      "ms": 88,
       "ok": true
     },
     {
       "name": "/domain",
       "want": 402,
       "status": 402,
-      "ms": 77,
+      "ms": 23,
       "ok": true
     },
     {
       "name": "/email-check",
       "want": 402,
       "status": 402,
-      "ms": 67,
+      "ms": 37,
       "ok": true
     },
     {
       "name": "/injection-check",
       "want": 402,
       "status": 402,
-      "ms": 66,
+      "ms": 57,
       "ok": true
     },
     {
@@ -58,49 +58,49 @@
       "name": "/chain/balance",
       "want": 402,
       "status": 402,
-      "ms": 71,
+      "ms": 22,
       "ok": true
     },
     {
       "name": "/chain/token-report",
       "want": 402,
       "status": 402,
-      "ms": 68,
+      "ms": 23,
       "ok": true
     },
     {
       "name": "/chain/honeypot",
       "want": 402,
       "status": 402,
-      "ms": 71,
+      "ms": 42,
       "ok": true
     },
     {
       "name": "/chain/preflight",
       "want": 402,
       "status": 402,
-      "ms": 45,
+      "ms": 26,
       "ok": true
     },
     {
       "name": "/chain/sanctions",
       "want": 402,
       "status": 402,
-      "ms": 105,
+      "ms": 28,
       "ok": true
     },
     {
       "name": "/federal-register",
       "want": 402,
       "status": 402,
-      "ms": 82,
+      "ms": 22,
       "ok": true
     },
     {
       "name": "/mcp tools/list",
       "want": "40+ tools",
       "status": 200,
-      "ms": 79,
+      "ms": 31,
       "tools": 41,
       "ok": true
     }
