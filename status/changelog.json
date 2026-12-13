@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-12-13",
+    "items": [
+      "Added /verify-pqc: checks a post-quantum signature (ML-DSA-65, SLH-DSA-SHAKE-128s/128f, or a hybrid of Ed25519 and ML-DSA-65 where both must pass) and returns the result per algorithm, verification time and key and signature bytes versus ECDSA. Verification only: it does not generate keys or sign. Uses the audited @noble/post-quantum and @noble/curves libraries. Tested on 18 offline cases (valid, tampered, wrong key, wrong length, hybrid halves) plus one live paid call.",
+      "Added /audit-exposure: tells you whether a Base wallet has already sent a transaction, which exposes its ECDSA public key on-chain. Base only, no off-chain signatures. Contracts return not_applicable.",
+      "Rewrote the /injection-check and /federal-register listings to open with the question an agent asks."
+    ]
+  },
+  {
     "date": "2026-11-25",
     "items": [
       "Added /x402/seller-check: reads an x402 seller's payment request without paying and returns ok, caution or avoid with a 0-100 risk score. Checks the payee against the OFAC and scam lists, and flags burn-address payees, unknown tokens, testnets, mismatched networks, very high prices and plain http. It checks payment terms only, not whether the seller delivers. Tested on 15 offline cases and live against one third-party seller; no accuracy measurement yet.",
