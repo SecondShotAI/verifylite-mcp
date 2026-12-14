@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T14:59:02.034Z",
+  "generatedAt": "2026-12-14T05:36:42.684Z",
   "base": "https://verifylite.hydratinghealingtouch.workers.dev",
   "now": {
     "ok": true,
@@ -12,23 +12,23 @@
       "days": 1,
       "runs": 2,
       "upPercent": 100,
-      "medianMs": 28
+      "medianMs": 32
     },
     {
       "days": 7,
-      "runs": 14,
+      "runs": 13,
       "upPercent": 100,
       "medianMs": 39
     },
     {
       "days": 30,
-      "runs": 80,
+      "runs": 78,
       "upPercent": 100,
-      "medianMs": 38
+      "medianMs": 37
     }
   ],
   "recordSince": "2026-11-07T11:48:38.075Z",
-  "totalRuns": 104,
+  "totalRuns": 105,
   "lastProblem": null,
   "measures": "Each run makes one request per endpoint with no retries. A check passes when /health answers 200, every paid endpoint answers 402 (payment required), and the MCP server lists its full tool set. It does not make paid calls, so it shows availability, not result quality."
 }
