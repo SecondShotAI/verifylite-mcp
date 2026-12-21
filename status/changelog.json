@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-19",
+    "items": [
+      "/chain/price now prices any Base token by address. Pass a token address and it returns the USD spot price from the deepest Uniswap V3 or Aerodrome Slipstream pool paired with WETH or USDC, with the pool's depth, a low-liquidity flag, and any disagreement between pools. It is a spot price, not a TWAP; Aerodrome v2 and Uniswap v4 pools are not covered. The Chainlink pairs and the price ($0.0029) are unchanged. No usable pool returns an error and no charge."
+    ]
+  },
+  {
     "date": "2026-12-13",
     "items": [
       "Added /verify-pqc: checks a post-quantum signature (ML-DSA-65, SLH-DSA-SHAKE-128s/128f, or a hybrid of Ed25519 and ML-DSA-65 where both must pass) and returns the result per algorithm, verification time and key and signature bytes versus ECDSA. Verification only: it does not generate keys or sign. Uses the audited @noble/post-quantum and @noble/curves libraries. Tested on 18 offline cases (valid, tampered, wrong key, wrong length, hybrid halves) plus one live paid call.",
