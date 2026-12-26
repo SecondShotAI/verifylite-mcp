@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-25T21:31:53.579Z",
+  "checkedAt": "2026-12-26T01:40:32.629Z",
   "base": "https://verifylite.hydratinghealingtouch.workers.dev",
   "ok": true,
   "passed": 14,
@@ -9,28 +9,28 @@
       "name": "/health",
       "want": 200,
       "status": 200,
-      "ms": 127,
+      "ms": 159,
       "ok": true
     },
     {
       "name": "/safe",
       "want": 402,
       "status": 402,
-      "ms": 42,
+      "ms": 40,
       "ok": true
     },
     {
       "name": "/read",
       "want": 402,
       "status": 402,
-      "ms": 74,
+      "ms": 52,
       "ok": true
     },
     {
       "name": "/domain",
       "want": 402,
       "status": 402,
-      "ms": 32,
+      "ms": 37,
       "ok": true
     },
     {
@@ -44,42 +44,42 @@
       "name": "/injection-check",
       "want": 402,
       "status": 402,
-      "ms": 33,
+      "ms": 32,
       "ok": true
     },
     {
       "name": "/package-check",
       "want": 402,
       "status": 402,
-      "ms": 48,
+      "ms": 31,
       "ok": true
     },
     {
       "name": "/chain/balance",
       "want": 402,
       "status": 402,
-      "ms": 35,
+      "ms": 36,
       "ok": true
     },
     {
       "name": "/chain/token-report",
       "want": 402,
       "status": 402,
-      "ms": 43,
+      "ms": 31,
       "ok": true
     },
     {
       "name": "/chain/honeypot",
       "want": 402,
       "status": 402,
-      "ms": 17,
+      "ms": 19,
       "ok": true
     },
     {
       "name": "/chain/preflight",
       "want": 402,
       "status": 402,
-      "ms": 53,
+      "ms": 29,
       "ok": true
     },
     {
@@ -93,14 +93,14 @@
       "name": "/federal-register",
       "want": 402,
       "status": 402,
-      "ms": 54,
+      "ms": 15,
       "ok": true
     },
     {
       "name": "/mcp tools/list",
       "want": "40+ tools",
       "status": 200,
-      "ms": 52,
+      "ms": 40,
       "tools": 43,
       "ok": true
     }
