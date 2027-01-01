@@ -1,5 +1,11 @@
 [
   {
+    "date": "2027-01-01",
+    "items": [
+      "/chain/gas now returns Base gas in USD with ready-to-sign fees. Besides the gas price, base fee and priority fee, it returns maxFeePerGas and maxPriorityFeePerGas (wei and hex) for an EIP-1559 transaction (2 x base fee + priority fee), and the cost of an ETH transfer, a USDC transfer and a swap in USD using the Chainlink ETH/USD price. Costs are L2 execution only; Base adds a small L1 data fee. If the ETH/USD price is unavailable or stale, the USD fields are null and the rest is still returned. The ETH-denominated fields and the price ($0.0015) are unchanged."
+    ]
+  },
+  {
     "date": "2026-12-19",
     "items": [
       "/chain/price now prices any Base token by address. Pass a token address and it returns the USD spot price from the deepest Uniswap V3 or Aerodrome Slipstream pool paired with WETH or USDC, with the pool's depth, a low-liquidity flag, and any disagreement between pools. It is a spot price, not a TWAP; Aerodrome v2 and Uniswap v4 pools are not covered. The Chainlink pairs and the price ($0.0029) are unchanged. No usable pool returns an error and no charge."
