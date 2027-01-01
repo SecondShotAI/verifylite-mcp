@@ -20,6 +20,9 @@ This repository documents the hosted service. The service's source code is not p
 | `/safe` | $0.009 | Safe to visit or not, before opening a link |
 | `/chain/preflight` | $0.0095 | Should I sign this, before signing |
 | `/injection-check` | $0.0044 | Malicious instructions or not, before following them |
+| `/chain/price` | $0.0029 | What a Base token is worth in USD, by address (Uniswap V3 and Aerodrome Slipstream pools, with pool depth and a low-liquidity flag), or Chainlink prices for ETH, BTC and more |
+| `/verify-pqc` | $0.0069 | Does this post-quantum signature verify (ML-DSA-65, SLH-DSA, or hybrid Ed25519 + ML-DSA-65)? Verification only; it signs nothing |
+| `/audit-exposure` | $0.0077 | Has this Base wallet already exposed its public key by sending a transaction? Base only; off-chain signatures are not covered |
 
 `list_prices` is free. Full prices live there, not in this table — see `list_prices` (free) or the service page. Prices are introductory launch prices and may change. The live prices are always in the payment request, in `list_prices`, and on the [service page](https://verifylite.hydratinghealingtouch.workers.dev/).
 
